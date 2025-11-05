@@ -1,7 +1,7 @@
 # 🕹️ Guess My Number Game
 
 A simple and interactive browser game built with **HTML**, **CSS**, and **JavaScript**.  
-The goal is to guess a secret number between **1 and 20** — the game gives you hints (“Too high!” / “Too low!”) until you find the correct answer.
+The goal is to guess a secret number between **1 and 20**, the game gives you hints (“Too high!” / “Too low!”) until you find the correct answer.
 
 ## ✨ Features
 - Randomly generated secret number each round  
